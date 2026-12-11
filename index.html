@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoGo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Auto<span>Go</span></a>
+            <nav class="nav-links">
+                <a href="#home">Bosh sahifa</a>
+                <a href="#cars">Avtomobillar</a>
+                <a href="#booking">Ijaralarim</a>
+            </nav>
+            <a href="#booking" class="login-btn">Kirish</a>
+        </div>
+    </header>
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Yo'lga chiqing,<br>mashina tayyor</h1>
+                <p>Minglab km yo'l, qulay narxlar va tez rasmiylashtirish</p>
+                <a href="#cars" class="main-btn">Avtomobil tanlash</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85" alt="Mashina">
+            </div>
+        </div>
+    </section>
+    <section class="cars-section container" id="cars">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">Barchasi</button>
+            <button class="filter-btn" data-category="biznes">Biznes</button>
+            <button class="filter-btn" data-category="yengil">Yengil</button>
+            <button class="filter-btn" data-category="minivan">Minivan</button>
+        </div>
+        <h2 class="section-title">Avtomobillar</h2>
+        <div class="car-list">
+            <div class="car-card col-1" data-category="biznes">
+                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80" alt="BMW">
+                <div class="car-info">
+                    <h3>BMW</h3>
+                    <p>Gibrid 4 o'rindiq</p>
+                    <p class="price">100$ / kun</p>
+                    <button class="rent-btn" data-car="BMW" data-price="100">Ijaraga olish</button>
+                </div>
+            </div>
+            <div class="car-card col-1" data-category="biznes">
+                <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=80" alt="Mercedes">
+                <div class="car-info">
+                    <h3>Mers</h3>
+                    <p>Gibrid 2 o'rindiq</p>
+                    <p class="price">100$ / kun</p>
+                    <button class="rent-btn" data-car="Mers" data-price="100">Ijaraga olish</button>
+                </div>
+            </div>
+            <div class="car-card col-1" data-category="yengil">
+                <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80" alt="Audi">
+                <div class="car-info">
+                    <h3>Audi</h3>
+                    <p>Gibrid 4 o'rindiq</p>
+                    <p class="price">80$ / kun</p>
+                    <button class="rent-btn" data-car="Audi" data-price="80">Ijaraga olish</button>
+                </div>
+            </div>
+            <div class="car-card col-1" data-category="biznes">
+                <img src="https://images.unsplash.com/photo-1520031441872-265e4ff70366?auto=format&fit=crop&w=900&q=80" alt="Mercedes G class">
+                <div class="car-info">
+                    <h3>Mercedes-Benz G class</h3>
+                    <p>Gibrid 6 o'rindiq</p>
+                    <p class="price">120$ / kun</p>
+                    <button class="rent-btn" data-car="Mercedes-Benz G class" data-price="120">Ijaraga olish</button>
+                </div>
+            </div>
+            <div class="car-card col-1" data-category="biznes">
+                <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=900&q=80" alt="Mercedes AMG">
+                <div class="car-info">
+                    <h3>BMW M4 COMPETITION</h3>
+                    <p>Gibrid 2 o'rindiq</p>
+                    <p class="price">150$ / kun</p>
+                    <button class="rent-btn" data-car="Mercedes-AMG" data-price="150">Ijaraga olish</button>
+                </div>
+            </div>
+            <div class="car-card col-1" data-category="yengil">
+                <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=900&q=80" alt="BMW M8">
+                <div class="car-info">
+                    <h3>BMW M4</h3>
+                    <p>Gibrid 2 o'rindiq</p>
+                    <p class="price">130$ / kun</p>
+                    <button class="rent-btn" data-car="BMW M8" data-price="130">Ijaraga olish</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="how-section container">
+        <h2 class="section-title">Qanday ishlaydi?</h2>
+        <div class="steps">
+            <div class="step-card col-1">
+                <span class="step-number">1</span>
+                <h3>Tanlang</h3>
+                <p>Kerakli mashinani toping</p>
+            </div>
+            <div class="step-card col-1">
+                <span class="step-number">2</span>
+                <h3>Band qiling</h3>
+                <p>Sanani va ma'lumotni kiriting</p>
+            </div>
+            <div class="step-card col-1">
+                <span class="step-number">3</span>
+                <h3>Yo'lga chiqing</h3>
+                <p>Mashinani oling va yuring</p>
+            </div>
+        </div>
+    </section>
+    <section class="booking-section container" id="booking">
+        <h2 class="section-title">Ijaraga olish</h2>
+        <div class="booking-layout">
+            <form class="booking-form" id="bookingForm">
+                <div class="form-group col-2">
+                    <label>Ism Familiya</label>
+                    <input type="text" id="fullname" placeholder="Ism Familiya" required>
+                </div>
+                <div class="form-group col-2">
+                    <label>Telefon</label>
+                    <input type="tel" id="phone" placeholder="+998 90 700 07 00" required>
+                </div>
+                <div class="form-group col-2">
+                    <label>Haydovchilik guvohnomasi</label>
+                    <input type="text" id="license" placeholder="AB 632732" required>
+                </div>
+                <div class="form-group col-2">
+                    <label>Olish sanasi</label>
+                    <input type="date" id="startDate" required>
+                </div>
+                <div class="form-group col-2">
+                    <label>Qaytarish sanasi</label>
+                    <input type="date" id="endDate" required>
+                </div>
+                <div class="form-group col-2">
+                    <label>Olish joyi</label>
+                    <input type="text" id="location" placeholder="Toshkent" required>
+                </div>
+                <p class="total-price col-2" id="totalPrice">Avtomobil tanlanmagan</p>
+                <button type="submit" class="main-btn col-2">Buyurtma berish</button>
+                <p class="form-message col-2" id="formMessage"></p>
+            </form>
+            <div class="selected-car">
+                <img id="selectedCarImage" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" alt="Mashina">
+                <div class="car-info">
+                    <h3 id="selectedCarName">Avtomobil tanlang</h3>
+                    <p>Gibrid 5 o'rindiq</p>
+                    <p class="price" id="selectedCarPrice">—</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <a href="#" class="logo">Auto<span>Go</span></a>
+            <p>© 2026 AutoGo. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
